@@ -1,0 +1,6 @@
+{
+  "name": "Al-Noor Atelier",
+  "description": "Timeless Arabian luxury modest fashion boutique offering handcrafted Dubai, Turkish, and royal black abayas, embroidered evening wear, and Medina silk hijabs from Hyderabad, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
